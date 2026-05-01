@@ -1,13 +1,13 @@
 1. Problem Statement
 
-  Banks lose customers (churn), which affects revenue.
-  The goal of this project is to predict whether a customer will leave the bank using an Artificial Neural Network model.
+    Banks lose customers (churn), which affects revenue.
+    The goal of this project is to predict whether a customer will leave the bank using an Artificial Neural Network model.
 
 2. Dataset
 
-  Source: (Kaggle)
-  Features: Age, Balance, Geography, Gender, Credit Score, etc.
-  Target: Churn (0 = Stay, 1 = Leave)
+    Source: (Kaggle)
+    Features: Age, Balance, Geography, Gender, Credit Score, etc.
+    Target: Churn (0 = Stay, 1 = Leave)
 
 3. import libraries
 4. upload file to google.colab
